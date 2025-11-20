@@ -1,0 +1,55 @@
+body {
+  background: #f4f4f4;
+  font-family: 'Playfair Display', serif;
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+.card {
+  background: white;
+  width: 450px;
+  padding: 60px 40px;
+  text-align: center;
+  border-radius: 6px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.script-title {
+  font-family: 'Great Vibes', cursive;
+  font-size: 48px;
+  margin: 0 0 20px;
+  color: #222;
+}
+
+.names {
+  font-size: 15px;
+  letter-spacing: 2px;
+  margin: 20px 0;
+}
+
+.text {
+  margin-top: 25px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.date {
+  margin: 20px 0;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.location {
+  margin-top: 20px;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.small {
+  margin-top: 30px;
+  font-size: 12px;
+  font-style: italic;
+  color: #444;
+}
